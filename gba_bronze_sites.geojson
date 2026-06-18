@@ -1,0 +1,912 @@
+{
+  "type": "FeatureCollection",
+  "name": "gba_bronze_sites",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.993744,
+          22.599775
+        ]
+      },
+      "properties": {
+        "sid": "SZ01",
+        "name_zh": "屋背岭遗址",
+        "name_en": "Wubeiling Site",
+        "era": "商周",
+        "era_bce_start": 1500,
+        "era_bce_end": 500,
+        "culture": "独立(岭南商时期文化)",
+        "site_type": "山岗墓地",
+        "province": "广东省",
+        "city": "深圳市",
+        "district": "南山区",
+        "address": "桃源街道南方科技大学校园内屋背岭",
+        "lat": 22.599775,
+        "lon": 113.993744,
+        "coord_source": "Wikipedia",
+        "coord_accuracy_m": 50,
+        "has_bronze": "少量",
+        "bronze_artifacts": "青铜器(具体种类待补)",
+        "protection_level": "省级文物保护单位",
+        "discovery_year": 1999,
+        "excavation_year": "2001-2002",
+        "is_gba": true,
+        "significance": "广东迄今发掘规模最大的商时期墓葬群;2001年全国十大考古新发现;证明岭南商代已有独立文化",
+        "source_url": "https://zh.wikipedia.org/wiki/屋背岭遗址"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.45099,
+          22.57393
+        ]
+      },
+      "properties": {
+        "sid": "SZ02",
+        "name_zh": "咸头岭遗址",
+        "name_en": "Xiantouling Site",
+        "era": "新石器中-青铜",
+        "era_bce_start": 5000,
+        "era_bce_end": 500,
+        "culture": "咸头岭文化(代表)",
+        "site_type": "沙丘遗址",
+        "province": "广东省",
+        "city": "深圳市",
+        "district": "大鹏新区",
+        "address": "大鹏街道下沙社区咸头岭海边沙堤",
+        "lat": 22.57393,
+        "lon": 114.45099,
+        "coord_source": "Nominatim",
+        "coord_accuracy_m": 300,
+        "has_bronze": "是(少量)",
+        "bronze_artifacts": "青铜器,含商代鸡形提梁壶",
+        "protection_level": "市级文物保护单位",
+        "discovery_year": 1981,
+        "excavation_year": "1985/1989/1997/2004/2006",
+        "is_gba": true,
+        "significance": "珠江三角洲最早史前文化代表;2006年全国十大考古新发现;咸头岭文化命名地",
+        "source_url": "http://www.szbaike.com/humanity/relic/ruins/2022-01-06/204.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.923,
+          22.483
+        ]
+      },
+      "properties": {
+        "sid": "SZ03",
+        "name_zh": "鹤地山商代遗址",
+        "name_en": "Hedishan Site",
+        "era": "商代",
+        "era_bce_start": 1600,
+        "era_bce_end": 1046,
+        "culture": "浮滨/屋背岭相关",
+        "site_type": "山岗遗址",
+        "province": "广东省",
+        "city": "深圳市",
+        "district": "南山区",
+        "address": "蛇口街道鹤地山",
+        "lat": 22.483,
+        "lon": 113.923,
+        "coord_source": "估算(地名+地图)",
+        "coord_accuracy_m": 1500,
+        "has_bronze": "未明确",
+        "bronze_artifacts": "待补",
+        "protection_level": "未公布",
+        "discovery_year": 1980,
+        "excavation_year": 1980,
+        "is_gba": true,
+        "significance": "深圳最早发现的商时期遗址之一;深圳先秦考古起点",
+        "source_url": "https://www.szns.gov.cn/mlns/whns/wwbhdw/content/post_12573746.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.13333,
+          22.21667
+        ]
+      },
+      "properties": {
+        "sid": "HK01",
+        "name_zh": "南丫岛深湾遗址",
+        "name_en": "Sham Wan, Lamma Island",
+        "era": "青铜时代",
+        "era_bce_start": 1500,
+        "era_bce_end": 221,
+        "culture": "青铜时代(香港)",
+        "site_type": "沙丘遗址",
+        "province": "香港特别行政区",
+        "city": "离岛区",
+        "district": "南丫岛",
+        "address": "南丫岛深湾(Sham Wan)西南面海沙堤",
+        "lat": 22.21667,
+        "lon": 114.13333,
+        "coord_source": "Nominatim(深灣軒-附近)",
+        "coord_accuracy_m": 500,
+        "has_bronze": "是",
+        "bronze_artifacts": "青铜鱼钩、斧等",
+        "protection_level": "法定古迹(Declared Monument)",
+        "discovery_year": 1926,
+        "excavation_year": "1926-1937, 1979-1981",
+        "is_gba": true,
+        "significance": "香港最重要的青铜时代遗址之一;多个时期遗存叠加(新石器中-历史时期)",
+        "source_url": "https://www.amo.gov.hk/sc/archaeology/prehistoric-period/bronze-age/index.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.11628,
+          22.22359
+        ]
+      },
+      "properties": {
+        "sid": "HK02",
+        "name_zh": "南丫岛大湾遗址",
+        "name_en": "Tai Wan, Lamma Island",
+        "era": "青铜时代",
+        "era_bce_start": 1500,
+        "era_bce_end": 221,
+        "culture": "青铜时代(香港)",
+        "site_type": "沙丘遗址",
+        "province": "香港特别行政区",
+        "city": "离岛区",
+        "district": "南丫岛",
+        "address": "南丫岛大湾旧村",
+        "lat": 22.22359,
+        "lon": 114.11628,
+        "coord_source": "Nominatim",
+        "coord_accuracy_m": 300,
+        "has_bronze": "是",
+        "bronze_artifacts": "青铜器出土",
+        "protection_level": "法定古迹",
+        "discovery_year": 1932,
+        "excavation_year": "1932, 1970s",
+        "is_gba": true,
+        "significance": "香港青铜时代代表遗址;1978年发掘商代青铜文化遗存",
+        "source_url": "https://www.amo.gov.hk/sc/archaeology/prehistoric-period/bronze-age/index.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.12267,
+          22.21273
+        ]
+      },
+      "properties": {
+        "sid": "HK03",
+        "name_zh": "南丫岛榕树湾",
+        "name_en": "Yung Shue Wan, Lamma Island",
+        "era": "青铜时代",
+        "era_bce_start": 1500,
+        "era_bce_end": 221,
+        "culture": "青铜时代(香港)",
+        "site_type": "沙丘遗址",
+        "province": "香港特别行政区",
+        "city": "离岛区",
+        "district": "南丫岛",
+        "address": "南丫岛榕树湾",
+        "lat": 22.21273,
+        "lon": 114.12267,
+        "coord_source": "Nominatim",
+        "coord_accuracy_m": 400,
+        "has_bronze": "是",
+        "bronze_artifacts": "青铜器",
+        "protection_level": "待考",
+        "discovery_year": -1,
+        "excavation_year": "-",
+        "is_gba": true,
+        "significance": "南丫岛青铜时代遗址群之一",
+        "source_url": "https://www.amo.gov.hk/sc/archaeology/prehistoric-period/bronze-age/index.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.12473,
+          22.20437
+        ]
+      },
+      "properties": {
+        "sid": "HK04",
+        "name_zh": "南丫岛芦须城",
+        "name_en": "Lo So Shing, Lamma Island",
+        "era": "青铜时代",
+        "era_bce_start": 1500,
+        "era_bce_end": 221,
+        "culture": "青铜时代(香港)",
+        "site_type": "沙丘遗址",
+        "province": "香港特别行政区",
+        "city": "离岛区",
+        "district": "南丫岛",
+        "address": "南丫岛芦须城",
+        "lat": 22.20437,
+        "lon": 114.12473,
+        "coord_source": "Nominatim",
+        "coord_accuracy_m": 400,
+        "has_bronze": "是",
+        "bronze_artifacts": "青铜器",
+        "protection_level": "待考",
+        "discovery_year": -1,
+        "excavation_year": "-",
+        "is_gba": true,
+        "significance": "南丫岛青铜时代遗址群之一",
+        "source_url": "https://www.amo.gov.hk/sc/archaeology/prehistoric-period/bronze-age/index.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.02417,
+          22.29432
+        ]
+      },
+      "properties": {
+        "sid": "HK05",
+        "name_zh": "大屿山蟹地湾",
+        "name_en": "Hai Tei Wan, Lantau",
+        "era": "青铜时代",
+        "era_bce_start": 1500,
+        "era_bce_end": 221,
+        "culture": "青铜时代(香港)",
+        "site_type": "沙丘遗址",
+        "province": "香港特别行政区",
+        "city": "离岛区",
+        "district": "大屿山",
+        "address": "大屿山蟹地湾(长沙栏)",
+        "lat": 22.29432,
+        "lon": 114.02417,
+        "coord_source": "Nominatim",
+        "coord_accuracy_m": 400,
+        "has_bronze": "是",
+        "bronze_artifacts": "青铜器",
+        "protection_level": "待考",
+        "discovery_year": -1,
+        "excavation_year": "-",
+        "is_gba": true,
+        "significance": "大屿山青铜时代遗址群之一",
+        "source_url": "https://www.amo.gov.hk/sc/archaeology/prehistoric-period/bronze-age/index.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.00917,
+          22.27815
+        ]
+      },
+      "properties": {
+        "sid": "HK06",
+        "name_zh": "大屿山东湾",
+        "name_en": "Tung Wan, Lantau",
+        "era": "青铜时代",
+        "era_bce_start": 1500,
+        "era_bce_end": 221,
+        "culture": "青铜时代(香港)",
+        "site_type": "沙丘遗址",
+        "province": "香港特别行政区",
+        "city": "离岛区",
+        "district": "大屿山",
+        "address": "大屿山东湾",
+        "lat": 22.27815,
+        "lon": 114.00917,
+        "coord_source": "Nominatim",
+        "coord_accuracy_m": 400,
+        "has_bronze": "是",
+        "bronze_artifacts": "青铜器",
+        "protection_level": "待考",
+        "discovery_year": -1,
+        "excavation_year": "-",
+        "is_gba": true,
+        "significance": "大屿山青铜时代遗址群之一",
+        "source_url": "https://www.amo.gov.hk/sc/archaeology/prehistoric-period/bronze-age/index.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.01142,
+          22.2526
+        ]
+      },
+      "properties": {
+        "sid": "HK07",
+        "name_zh": "大屿山万角咀",
+        "name_en": "Man Kok Tsui, Lantau",
+        "era": "青铜时代",
+        "era_bce_start": 1500,
+        "era_bce_end": 221,
+        "culture": "青铜时代(香港)",
+        "site_type": "沙丘遗址",
+        "province": "香港特别行政区",
+        "city": "离岛区",
+        "district": "大屿山",
+        "address": "大屿山万角咀(圆角)",
+        "lat": 22.2526,
+        "lon": 114.01142,
+        "coord_source": "Nominatim",
+        "coord_accuracy_m": 400,
+        "has_bronze": "是",
+        "bronze_artifacts": "青铜器",
+        "protection_level": "待考",
+        "discovery_year": -1,
+        "excavation_year": "-",
+        "is_gba": true,
+        "significance": "大屿山青铜时代遗址群之一",
+        "source_url": "https://www.amo.gov.hk/sc/archaeology/prehistoric-period/bronze-age/index.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.06403,
+          22.35334
+        ]
+      },
+      "properties": {
+        "sid": "HK08",
+        "name_zh": "马湾东湾仔",
+        "name_en": "Tung Wan Tsai, Ma Wan",
+        "era": "青铜时代",
+        "era_bce_start": 1500,
+        "era_bce_end": 221,
+        "culture": "青铜时代(香港)",
+        "site_type": "沙丘遗址",
+        "province": "香港特别行政区",
+        "city": "荃湾区",
+        "district": "马湾",
+        "address": "马湾东湾仔北",
+        "lat": 22.35334,
+        "lon": 114.06403,
+        "coord_source": "Nominatim",
+        "coord_accuracy_m": 300,
+        "has_bronze": "是",
+        "bronze_artifacts": "青铜斧等",
+        "protection_level": "法定古迹",
+        "discovery_year": 1990,
+        "excavation_year": "1990s",
+        "is_gba": true,
+        "significance": "马湾青铜时代代表遗址",
+        "source_url": "https://www.amo.gov.hk/sc/archaeology/prehistoric-period/bronze-age/index.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.93703,
+          22.29458
+        ]
+      },
+      "properties": {
+        "sid": "HK09",
+        "name_zh": "赤鱲角过路湾",
+        "name_en": "Kwo Lo Wan, Chek Lap Kok",
+        "era": "青铜时代",
+        "era_bce_start": 1500,
+        "era_bce_end": 221,
+        "culture": "青铜时代(香港)",
+        "site_type": "沙丘遗址",
+        "province": "香港特别行政区",
+        "city": "离岛区",
+        "district": "赤鱲角",
+        "address": "赤鱲角过路湾(机场岛建前)",
+        "lat": 22.29458,
+        "lon": 113.93703,
+        "coord_source": "Nominatim",
+        "coord_accuracy_m": 300,
+        "has_bronze": "是",
+        "bronze_artifacts": "青铜器",
+        "protection_level": "已发掘记录",
+        "discovery_year": -1,
+        "excavation_year": "1990s机场建设前抢救发掘",
+        "is_gba": true,
+        "significance": "赤鱲角青铜时代遗址;机场建设抢救性发掘",
+        "source_url": "https://www.amo.gov.hk/sc/archaeology/prehistoric-period/bronze-age/index.html"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.19384,
+          21.98743
+        ]
+      },
+      "properties": {
+        "sid": "ZH01",
+        "name_zh": "宝镜湾遗址",
+        "name_en": "Baojingwan Site",
+        "era": "新石器晚-青铜早",
+        "era_bce_start": 3000,
+        "era_bce_end": 1000,
+        "culture": "咸头岭文化延伸",
+        "site_type": "沙丘连山岗遗址",
+        "province": "广东省",
+        "city": "珠海市",
+        "district": "金湾区",
+        "address": "金湾区南水镇高栏岛西南部宝镜湾(风猛鹰山西北坡)",
+        "lat": 21.98743,
+        "lon": 113.19384,
+        "coord_source": "Nominatim",
+        "coord_accuracy_m": 300,
+        "has_bronze": "待考(以陶器石器为主)",
+        "bronze_artifacts": "少量青铜器(待补)",
+        "protection_level": "全国重点文物保护单位(第六批2006)",
+        "discovery_year": 1989,
+        "excavation_year": "1997-2000",
+        "is_gba": true,
+        "significance": "珠海最重要的史前遗址;含摩崖石刻画('藏宝洞'等五处七幅);2006年全国重点",
+        "source_url": "https://baike.baidu.com/item/宝镜湾遗址/7616414"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.65911,
+          22.4199
+        ]
+      },
+      "properties": {
+        "sid": "ZH02",
+        "name_zh": "后沙湾遗址",
+        "name_en": "Houshawan Site",
+        "era": "新石器中-青铜",
+        "era_bce_start": 5000,
+        "era_bce_end": 1000,
+        "culture": "咸头岭文化相关",
+        "site_type": "沙丘遗址",
+        "province": "广东省",
+        "city": "珠海市",
+        "district": "香洲区",
+        "address": "香洲区后沙湾",
+        "lat": 22.4199,
+        "lon": 113.65911,
+        "coord_source": "Nominatim",
+        "coord_accuracy_m": 500,
+        "has_bronze": "待考",
+        "bronze_artifacts": "待补",
+        "protection_level": "待考",
+        "discovery_year": -1,
+        "excavation_year": "-",
+        "is_gba": true,
+        "significance": "环珠江口咸头岭文化相关遗址之一",
+        "source_url": "http://www.hwjyw.com/root_seeking/introduction/lswh/200804/t20080428_16116.shtml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.835,
+          23.27
+        ]
+      },
+      "properties": {
+        "sid": "GZ01",
+        "name_zh": "浮扶岭墓地",
+        "name_en": "Fufuling Cemetery",
+        "era": "西周-战国",
+        "era_bce_start": 1046,
+        "era_bce_end": 221,
+        "culture": "岭南青铜(独立)",
+        "site_type": "先秦墓地",
+        "province": "广东省",
+        "city": "广州市",
+        "district": "增城区",
+        "address": "增城区增江街道白湖村浮扶岭",
+        "lat": 23.27,
+        "lon": 113.835,
+        "coord_source": "估算(增江街+地图)",
+        "coord_accuracy_m": 2000,
+        "has_bronze": "是",
+        "bronze_artifacts": "青铜器(具体种类待补)",
+        "protection_level": "市级文物保护单位",
+        "discovery_year": 2009,
+        "excavation_year": "2009-2010",
+        "is_gba": true,
+        "significance": "广州地区考古发掘面积最大的先秦墓地;350+墓葬,出土1000+件文物",
+        "source_url": "https://baike.baidu.com/item/浮扶岭墓群/7873443"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.27976,
+          23.16379
+        ]
+      },
+      "properties": {
+        "sid": "HZ01",
+        "name_zh": "横岭山先秦墓地",
+        "name_en": "Henglingshan Cemetery",
+        "era": "商周",
+        "era_bce_start": 1500,
+        "era_bce_end": 221,
+        "culture": "岭南青铜(缚娄古国关联)",
+        "site_type": "先秦墓地",
+        "province": "广东省",
+        "city": "惠州市",
+        "district": "博罗县",
+        "address": "博罗县罗阳街道横岭山",
+        "lat": 23.16379,
+        "lon": 114.27976,
+        "coord_source": "Nominatim",
+        "coord_accuracy_m": 500,
+        "has_bronze": "是",
+        "bronze_artifacts": "青铜鼎、甬钟、矛、斧等",
+        "protection_level": "全国重点文物保护单位",
+        "discovery_year": 2000,
+        "excavation_year": 2000,
+        "is_gba": true,
+        "significance": "广东规模最大、等级最高青铜时代墓葬群;2000年全国十大考古新发现;缚娄古国研究关键",
+        "source_url": "https://baike.baidu.com/item/广东博罗横岭山先秦墓地/10327316"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.66842,
+          22.81624
+        ]
+      },
+      "properties": {
+        "sid": "DG01",
+        "name_zh": "蚝岗遗址",
+        "name_en": "Haogang Site",
+        "era": "新石器晚-青铜早",
+        "era_bce_start": 3500,
+        "era_bce_end": 1000,
+        "culture": "环珠江口(咸头岭文化相关)",
+        "site_type": "贝丘遗址",
+        "province": "广东省",
+        "city": "东莞市",
+        "district": "虎门镇",
+        "address": "虎门镇白沙村蚝岗",
+        "lat": 22.81624,
+        "lon": 113.66842,
+        "coord_source": "Nominatim",
+        "coord_accuracy_m": 500,
+        "has_bronze": "是(少量)",
+        "bronze_artifacts": "待补",
+        "protection_level": "省级文物保护单位",
+        "discovery_year": 2003,
+        "excavation_year": 2003,
+        "is_gba": true,
+        "significance": "广东最早被确认的新石器晚期过渡到青铜时代早期遗址之一",
+        "source_url": "https://baike.baidu.com/item/蚝岗遗址"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.01754,
+          23.07558
+        ]
+      },
+      "properties": {
+        "sid": "DG02",
+        "name_zh": "圆洲新村遗址",
+        "name_en": "Yuanzhouxincun Site",
+        "era": "新石器晚-青铜",
+        "era_bce_start": 3500,
+        "era_bce_end": 500,
+        "culture": "环珠江口",
+        "site_type": "贝丘遗址",
+        "province": "广东省",
+        "city": "东莞市",
+        "district": "企石镇",
+        "address": "企石镇圆洲新村",
+        "lat": 23.07558,
+        "lon": 114.01754,
+        "coord_source": "Nominatim",
+        "coord_accuracy_m": 800,
+        "has_bronze": "待考",
+        "bronze_artifacts": "待补",
+        "protection_level": "待考",
+        "discovery_year": -1,
+        "excavation_year": "-",
+        "is_gba": true,
+        "significance": "东莞东江流域先秦遗址",
+        "source_url": "https://baike.baidu.com/item/圆洲新村遗址"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.87234,
+          22.9982
+        ]
+      },
+      "properties": {
+        "sid": "DG03",
+        "name_zh": "银岗古窑场遗址",
+        "name_en": "Yingang Ancient Kiln",
+        "era": "先秦-汉",
+        "era_bce_start": -1,
+        "era_bce_end": -1,
+        "culture": "岭南窑业",
+        "site_type": "窑场遗址",
+        "province": "广东省",
+        "city": "东莞市",
+        "district": "寮步镇",
+        "address": "寮步镇银岗",
+        "lat": 22.9982,
+        "lon": 113.87234,
+        "coord_source": "Nominatim",
+        "coord_accuracy_m": 800,
+        "has_bronze": "否",
+        "bronze_artifacts": "无(陶瓷窑)",
+        "protection_level": "省级文物保护单位",
+        "discovery_year": -1,
+        "excavation_year": "-",
+        "is_gba": true,
+        "significance": "广东先秦制陶业代表;陶瓷史研究",
+        "source_url": "https://baike.baidu.com/item/银岗古窑场遗址"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.11734,
+          23.01202
+        ]
+      },
+      "properties": {
+        "sid": "FS01",
+        "name_zh": "河宕遗址",
+        "name_en": "Hedang Site",
+        "era": "新石器晚",
+        "era_bce_start": 4000,
+        "era_bce_end": 3000,
+        "culture": "环珠江口",
+        "site_type": "贝丘遗址",
+        "province": "广东省",
+        "city": "佛山市",
+        "district": "禅城区",
+        "address": "禅城区石湾镇河宕",
+        "lat": 23.01202,
+        "lon": 113.11734,
+        "coord_source": "Nominatim",
+        "coord_accuracy_m": 500,
+        "has_bronze": "无(新石器晚)",
+        "bronze_artifacts": "无",
+        "protection_level": "全国重点文物保护单位(第七批2013)",
+        "discovery_year": 1957,
+        "excavation_year": "1970s-1980s",
+        "is_gba": true,
+        "significance": "珠江三角洲新石器时代晚期-青铜时代过渡期代表",
+        "source_url": "https://baike.baidu.com/item/河宕遗址"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.13752,
+          23.03141
+        ]
+      },
+      "properties": {
+        "sid": "FS02",
+        "name_zh": "鱿鱼岗遗址",
+        "name_en": "Youyugang Site",
+        "era": "新石器晚-青铜",
+        "era_bce_start": 3500,
+        "era_bce_end": 500,
+        "culture": "环珠江口",
+        "site_type": "贝丘遗址",
+        "province": "广东省",
+        "city": "佛山市",
+        "district": "南海区",
+        "address": "南海区鱿鱼岗",
+        "lat": 23.03141,
+        "lon": 113.13752,
+        "coord_source": "Nominatim",
+        "coord_accuracy_m": 500,
+        "has_bronze": "待考",
+        "bronze_artifacts": "待补",
+        "protection_level": "省级文物保护单位",
+        "discovery_year": -1,
+        "excavation_year": "-",
+        "is_gba": true,
+        "significance": "佛山先秦-青铜时代遗址",
+        "source_url": "https://baike.baidu.com/item/鱿鱼岗遗址"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.88669,
+          22.90329
+        ]
+      },
+      "properties": {
+        "sid": "FS03",
+        "name_zh": "古椰贝丘遗址",
+        "name_en": "Guye Shell Mound",
+        "era": "新石器晚-青铜",
+        "era_bce_start": 4000,
+        "era_bce_end": 1000,
+        "culture": "环珠江口",
+        "site_type": "贝丘遗址",
+        "province": "广东省",
+        "city": "佛山市",
+        "district": "高明区",
+        "address": "高明区古椰村",
+        "lat": 22.90329,
+        "lon": 112.88669,
+        "coord_source": "Nominatim",
+        "coord_accuracy_m": 800,
+        "has_bronze": "待考",
+        "bronze_artifacts": "待补",
+        "protection_level": "待考",
+        "discovery_year": -1,
+        "excavation_year": "-",
+        "is_gba": true,
+        "significance": "佛山西部先秦遗址",
+        "source_url": "https://baike.baidu.com/item/古椰贝丘遗址"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.57906,
+          24.67054
+        ]
+      },
+      "properties": {
+        "sid": "SG01",
+        "name_zh": "石峡遗址",
+        "name_en": "Shixia Site",
+        "era": "新石器-青铜(4叠层)",
+        "era_bce_start": 4000,
+        "era_bce_end": 500,
+        "culture": "石峡文化(命名地)",
+        "site_type": "山岗遗址",
+        "province": "广东省",
+        "city": "韶关市",
+        "district": "曲江区",
+        "address": "曲江区马坝镇狮子岩",
+        "lat": 24.67054,
+        "lon": 113.57906,
+        "coord_source": "Nominatim",
+        "coord_accuracy_m": 300,
+        "has_bronze": "是",
+        "bronze_artifacts": "青铜器(第三、四期)",
+        "protection_level": "全国重点文物保护单位(第三批1988)",
+        "discovery_year": 1972,
+        "excavation_year": "1973-1985",
+        "is_gba": false,
+        "significance": "岭南罕见的4叠层遗址;石峡文化命名地;岭南青铜文化源头之一",
+        "source_url": "https://baike.baidu.com/item/石峡遗址/7042598"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.16094,
+          23.30005
+        ]
+      },
+      "properties": {
+        "sid": "JY01",
+        "name_zh": "虎头埔古窑址",
+        "name_en": "Hutoupu Ancient Kiln",
+        "era": "新石器晚-青铜早",
+        "era_bce_start": 3500,
+        "era_bce_end": 2500,
+        "culture": "浮滨文化",
+        "site_type": "窑址",
+        "province": "广东省",
+        "city": "揭阳市",
+        "district": "普宁市",
+        "address": "普宁市虎头埔",
+        "lat": 23.30005,
+        "lon": 116.16094,
+        "coord_source": "Nominatim",
+        "coord_accuracy_m": 800,
+        "has_bronze": "关联(浮滨青铜)",
+        "bronze_artifacts": "关联浮滨青铜器",
+        "protection_level": "全国重点文物保护单位(第七批2013)",
+        "discovery_year": 1982,
+        "excavation_year": 1982,
+        "is_gba": false,
+        "significance": "'广东第一窑';潮汕文化早期三部曲(虎头埔-后山-浮滨)",
+        "source_url": "https://www.sohu.com/a/678887877_121124429"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.98076,
+          23.7302
+        ]
+      },
+      "properties": {
+        "sid": "CZ01",
+        "name_zh": "联饶顶大埔山墓葬",
+        "name_en": "Dabushan Cemetery, Lianrao",
+        "era": "商周(浮滨)",
+        "era_bce_start": 1500,
+        "era_bce_end": 800,
+        "culture": "浮滨文化",
+        "site_type": "墓地",
+        "province": "广东省",
+        "city": "潮州市",
+        "district": "饶平县",
+        "address": "饶平县联饶镇顶大埔山",
+        "lat": 23.7302,
+        "lon": 116.98076,
+        "coord_source": "Nominatim",
+        "coord_accuracy_m": 1000,
+        "has_bronze": "是",
+        "bronze_artifacts": "青铜戈(长援、亚腰、直内无胡,长17.3cm) 等",
+        "protection_level": "省级文物保护单位",
+        "discovery_year": -1,
+        "excavation_year": "-",
+        "is_gba": false,
+        "significance": "浮滨文化青铜器出土点之一;广东出土青铜器 25+件中四个地点之一",
+        "source_url": "https://baike.baidu.com/item/浮滨文化/9466823"
+      }
+    }
+  ]
+}
